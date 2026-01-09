@@ -1,0 +1,193 @@
+{
+  "big_ten_network": {
+    "name": "Big Ten Network",
+    "scoreboard_location": "bottom-left",
+    "layout_description": "Scoreboard positioned in bottom-left corner. Compact horizontal layout with team logos/abbreviations on left, scores prominently displayed in center, and game information on right. Red and white branding consistent with Big Ten identity.",
+    "game_clock_rules": [
+      "Game clock displayed in MM:SS format",
+      "Located on the RIGHT side of the scoreboard box",
+      "White text on dark background for high contrast",
+      "Larger and more prominent than any shot clock display",
+      "Typically shows values from 20:00 down to 0:00 (college format)"
+    ],
+    "shot_clock_warning": "Shot clock may appear as smaller separate display, usually shows 0-30 seconds (college shot clock). DO NOT confuse with game clock which shows minutes and seconds.",
+    "period_format": "1ST or 2ND (half indicators) or OT for overtime",
+    "visual_cues": [
+      "Red and white color scheme (Big Ten branding)",
+      "Bottom-left corner placement (NOT top corner)",
+      "Team logos prominently displayed",
+      "Dark semi-transparent background box",
+      "White text for scores and clock"
+    ],
+    "possession_indicator": "Small possession arrow or triangle next to team with ball - NOT part of score",
+    "common_issues": [
+      "Scoreboard at BOTTOM not top - different from most broadcasts",
+      "Shot clock separate from main scoreboard",
+      "Period displayed as '1ST' or '2ND' not 'Q1' or 'Q2'",
+      "Possession indicator could be mistaken for score modifier"
+    ],
+    "additional_context": "Big Ten Network uses bottom-left placement which is unusual. Always look at BOTTOM of screen first for this broadcaster."
+  },
+  
+  "fox_sports": {
+    "name": "Fox Sports",
+    "scoreboard_location": "top-left",
+    "layout_description": "Scoreboard located in top-left corner. Modern design with team abbreviations displayed horizontally. Scores shown in large bold numbers. Game clock appears below or to the right of scores. Clean, minimalist design with high contrast.",
+    "game_clock_rules": [
+      "Game clock format: MM:SS (e.g., 15:42)",
+      "Located BELOW the team scores or to the RIGHT",
+      "White or light-colored text on semi-transparent dark background",
+      "Significantly larger than shot clock display",
+      "Most prominent timer on screen - impossible to miss",
+      "Range: 0:00 to 20:00 (college) or 12:00 (NBA)"
+    ],
+    "shot_clock_warning": "Shot clock appears as small number (0-35) often on the RIGHT EDGE of scoreboard or completely separate. Shows only seconds (no minutes). ALWAYS IGNORE any timer showing only seconds less than 40.",
+    "period_format": "1st, 2nd, 3rd, 4th OR 1H, 2H (varies by league) or OT",
+    "visual_cues": [
+      "White text on semi-transparent dark background",
+      "Top-left corner placement (standard position)",
+      "Modern, clean font",
+      "High contrast for readability",
+      "FOX branding may appear nearby",
+      "Horizontal team layout (side by side)"
+    ],
+    "possession_indicator": "May show possession indicator (small dot or triangle) near team name - NOT part of score",
+    "common_issues": [
+      "Shot clock on right side easily confused with game clock",
+      "Possession indicator mistaken as part of score",
+      "During replays, scoreboard may be hidden or minimized",
+      "Graphics overlays during highlights can obscure scoreboard"
+    ],
+    "additional_context": "Fox Sports uses consistent top-left placement. Game clock is ALWAYS in MM:SS format. Shot clock will NEVER show minutes."
+  },
+  
+  "espn": {
+    "name": "ESPN",
+    "scoreboard_location": "top-left",
+    "layout_description": "Compact scoreboard in top-left corner with distinctive yellow/gold accent colors. Horizontal layout with team abbreviations, scores, and game info in a single line. Possession triangle indicator is a key visual feature. Modern, information-dense design.",
+    "game_clock_rules": [
+      "Game clock format: MM:SS or MM:SS.T (may show tenths of second in final minute)",
+      "Located in the CENTER-RIGHT portion of scoreboard",
+      "Yellow/gold colored background or highlight",
+      "Format includes colon separator (MM:SS)",
+      "Larger and more centrally positioned than shot clock",
+      "Shows full game time remaining in period"
+    ],
+    "shot_clock_warning": "Shot clock displayed SEPARATELY, usually as small number in corner or edge of scoreboard. Shows 0-30 seconds (college) or 0-24 (NBA). CRITICAL: Shot clock has NO colon (:) - just a number. Game clock ALWAYS has colon.",
+    "period_format": "1ST, 2ND, 3RD, 4TH (quarters) or 1H, 2H (halves) or OT",
+    "visual_cues": [
+      "Yellow/gold color scheme (ESPN signature)",
+      "Black background for score area",
+      "Top-left corner standard placement",
+      "Possession triangle between or near teams (DISTINCTIVE FEATURE)",
+      "Compact, single-line horizontal layout",
+      "ESPN logo often visible"
+    ],
+    "possession_indicator": "CRITICAL: Small yellow/gold triangle pointing to team with possession. Located between team names. This is NOT a score indicator, NOT an arrow pointing up/down. Just shows which team has the ball.",
+    "common_issues": [
+      "Possession triangle frequently misread as score change indicator",
+      "Shot clock number confused with game clock when partially obscured",
+      "Tenths of seconds in final minute (.T) can confuse parsing",
+      "Compact layout means elements are close together - easy to misread",
+      "During halftime or timeouts, scoreboard changes format"
+    ],
+    "additional_context": "ESPN's possession triangle is UNIQUE and often causes confusion. Always ignore triangle - it only shows possession, never affects score. Look for the COLON (:) to identify game clock vs shot clock."
+  },
+  
+  "cbs_sports": {
+    "name": "CBS Sports", 
+    "scoreboard_location": "bottom-center",
+    "layout_description": "Scoreboard positioned at bottom-center of screen. Wide, horizontal banner design. Features team logos, scores, game clock, and additional game information. Blue color scheme (CBS branding). More spacious layout compared to top-corner scoreboards.",
+    "game_clock_rules": [
+      "Game clock in CENTER of scoreboard banner",
+      "Format: MM:SS with colon separator",
+      "White text on blue or dark background",
+      "Very prominent - central position makes it impossible to miss",
+      "Typically the LARGEST text element in scoreboard",
+      "Located between the two team scores"
+    ],
+    "shot_clock_warning": "Shot clock shown separately, often at edge of scoreboard or as overlay. Shows 0-35 seconds only. NEVER has minutes. Will reset frequently during play. IGNORE any timer showing less than 40 seconds with no colon.",
+    "period_format": "1st, 2nd, 3rd, 4th (quarters) or 1st Half, 2nd Half or OT/OT2",
+    "visual_cues": [
+      "Blue and white color scheme (CBS branding)",
+      "Bottom-center placement (NOT top)",
+      "Wide banner format spanning significant portion of screen width",
+      "Team logos typically shown (not just abbreviations)",
+      "CBS eye logo may be visible",
+      "More spacious, spread-out layout"
+    ],
+    "possession_indicator": "Possession indicator may appear as small arrow or highlight near team name. NOT part of score.",
+    "common_issues": [
+      "Bottom placement is unusual - must look at BOTTOM of screen",
+      "During commercial breaks or replays, scoreboard disappears completely",
+      "Wide format means game clock is farther from scores",
+      "Graphics overlays during highlights positioned at top don't conflict with scoreboard",
+      "Shot clock may appear in different positions throughout broadcast"
+    ],
+    "additional_context": "CBS Sports uses bottom-center placement similar to NFL broadcasts. Always check BOTTOM of screen first. Game clock always centered and very prominent."
+  },
+  
+  "peacock": {
+    "name": "Peacock",
+    "scoreboard_location": "top-center",
+    "layout_description": "Modern scoreboard design spanning top-center of screen. Symmetrical layout with team information on left and right sides. Game clock prominently centered between teams. Colorful gradient backgrounds reflecting Peacock branding. Contemporary, visually appealing design.",
+    "game_clock_rules": [
+      "Game clock CENTERED between team scores - most prominent position",
+      "Format: MM:SS with colon",
+      "Large, bold display in center of scoreboard",
+      "Cannot be missed - it's the visual focal point",
+      "White or light colored text for maximum visibility",
+      "This is the MOST prominent timer on entire screen"
+    ],
+    "shot_clock_warning": "Shot clock may appear as small circular timer graphic on side of screen or in corner of scoreboard. Shows 0-24 seconds (NBA) or 0-30 (college). Often has distinctive circular/arc design. IGNORE completely - game clock is the centered, large timer.",
+    "period_format": "Q1, Q2, Q3, Q4 (quarters), OT, OT2",
+    "visual_cues": [
+      "Colorful gradient background (purple, blue - Peacock colors)",
+      "Top-center placement (centered, not corner)",
+      "Symmetrical design (mirror layout left/right)",
+      "Modern, sleek font",
+      "Game clock visually centered and balanced",
+      "Peacock branding may be visible"
+    ],
+    "possession_indicator": "Possession indicator subtle, may be small dot or highlight. Not prominent.",
+    "common_issues": [
+      "Circular shot clock display is distinctive but could confuse if not looking at center",
+      "Centered layout different from typical corner scoreboards",
+      "Graphics during replays may overlay the scoreboard",
+      "Color scheme varies by game but always has gradient effect"
+    ],
+    "additional_context": "Peacock's centered design makes game clock identification easiest. If you see a large centered timer in MM:SS format, that's always the game clock. Ignore any other timers."
+  },
+  
+  "unknown": {
+    "name": "Unknown Broadcaster",
+    "scoreboard_location": "various",
+    "layout_description": "Use visual analysis to identify scoreboard components. Look for rectangular overlay typically in corners (top-left most common) or bottom of screen containing team information and timing.",
+    "game_clock_rules": [
+      "Game clock is typically the LARGEST, most PROMINENT timer visible",
+      "Range: 0:00 to 20:00 (college) or 12:00 (NBA quarter)",
+      "Format usually MM:SS with COLON separator - this is key identifier",
+      "Positioned centrally within scoreboard area",
+      "Decreases steadily during play (unlike shot clock which resets)",
+      "Shows MINUTES and SECONDS - if it only shows seconds, it's likely shot clock"
+    ],
+    "shot_clock_warning": "Shot clock is smaller, resets frequently, shows 0-35 seconds ONLY. NEVER shows minutes. May be circular, may be in corner. CRITICAL RULE: Any timer showing less than 40 seconds with NO colon is shot clock - IGNORE IT. Game clock ALWAYS has format MM:SS.",
+    "period_format": "Various formats: Q1/Q2/Q3/Q4, 1st/2nd/3rd/4th, 1H/2H, 1st Half/2nd Half, or OT. Look for text near team scores.",
+    "visual_cues": [
+      "Scoreboard typically overlaid on video in corner or bottom",
+      "High contrast colors for visibility (white on dark common)",
+      "Team abbreviations or logos visible",
+      "Scores shown as numbers adjacent to team identifiers",
+      "Semi-transparent or solid background box"
+    ],
+    "possession_indicator": "May show possession via arrow, triangle, dot, or highlight. Never affects score value - purely informational.",
+    "common_issues": [
+      "Shot clock most commonly confused with game clock",
+      "Possession indicators misread as score changes",
+      "During replays/highlights, scoreboard may be hidden",
+      "Timeout/break graphics may replace scoreboard temporarily",
+      "Different periods may have different scoreboard layouts"
+    ],
+    "additional_context": "When in doubt, apply these rules: (1) Game clock has COLON and shows MINUTES, (2) Game clock is LARGEST timer, (3) Game clock DECREASES steadily, never resets mid-period, (4) Look for MM:SS format - that's always game clock."
+  }
+}

@@ -1,0 +1,14 @@
+.DS_Store
+*.pyc
+__pycache__/
+*.egg-info/
+dist/
+build/
+.env
+data/frames/
+data/video.mp4
+data/.cache/
+data/outputs/segments/*.mp4
+*.mp4
+.venv/
+venv/

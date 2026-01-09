@@ -1,0 +1,79 @@
+# Basketball Score Detector Configuration
+
+# VLM Provider Configuration
+vlm:
+  # Provider options: "claude", "gpt4v"
+  provider: "claude"
+  
+  # Model configurations (optional - will use defaults if not specified)
+  models:
+    claude: "claude-3-5-sonnet-20241022"    # Claude Sonnet 3.5 (recommended)
+    # claude: "claude-3-opus-20240229"      # Claude Opus (more expensive, potentially higher accuracy)
+    # claude: "claude-3-haiku-20240307"     # Claude Haiku (cheaper, faster)
+    gpt4v: "gpt-4o"                          # GPT-4 Vision (alternative)
+  
+  # Temperature for VLM calls
+  temperature: 0.1
+  
+  # API Keys (alternatively set via environment variables)
+  # anthropic_api_key: "your-key-here"  # Or set ANTHROPIC_API_KEY env var
+  # openai_api_key: "your-key-here"     # Or set OPENAI_API_KEY env var
+
+# Video Processing Configuration
+video:
+  # Default frames per second to extract
+  default_fps: 1
+  
+  # Frame extraction quality (1-31, lower is better)
+  quality: 2
+  
+  # Temporary frames directory
+  frames_dir: "data/frames"
+
+# Pipeline Configuration
+pipeline:
+  # Output directory for results
+  output_dir: "data/outputs"
+  
+  # Skip video segment generation by default
+  skip_segments: false
+  
+  # Segment duration (seconds before and after event)
+  segment_duration:
+    before: 5
+    after: 10
+
+# Broadcaster Detection Configuration
+broadcaster:
+  # Number of sample frames to use for detection
+  sample_frames: 5
+  
+  # Sample frame interval (take every Nth frame)
+  sample_interval: 2
+
+# Temporal Validation Configuration
+temporal:
+  # Window size for majority voting (frames)
+  validation_window: 5
+  
+  # Enable temporal smoothing
+  enable_smoothing: true
+
+# Event Detection Configuration
+events:
+  # Minimum time between events (seconds) to avoid duplicates
+  min_event_spacing: 5
+  
+  # Enable play type classification (2pt, 3pt, free throw)
+  classify_play_type: true
+
+# Caching Configuration
+cache:
+  # Enable response caching
+  enabled: true
+  
+  # Cache directory
+  cache_dir: "data/cache"
+  
+  # Cache expiration (hours)
+  expiration: 24
